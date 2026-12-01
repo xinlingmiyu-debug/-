@@ -5,6 +5,72 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+  - name: US VMESS-08 | free-nodes - undefinedms
+    type: vmess
+    server: 172.245.106.236
+    port: 52080
+    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: US VMESS-09 | free-nodes - undefinedms
+    type: vmess
+    server: 107.172.18.132
+    port: 52080
+    uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: 未知 VMESS-15 | free-nodes - undefinedms
+    type: vmess
+    server: 194.58.44.106
+    port: 443
+    uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /api/v1/graphql
+      headers:
+        Host: cg1c13.waimaojd.com
+  - name: JP VMESS-16 | free-nodes - undefinedms
+    type: vmess
+    server: liqzf4z-g05.jp05-h6-vm0.entry.fr0528.art
+    port: 46486
+    uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+    alterId: 1
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: US VMESS-17 | free-nodes - undefinedms
+    type: vmess
+    server: 166.1.18.220
+    port: 443
+    uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /api/v1/graphql
+      headers:
+        Host: cg1c16.waimaojd.com
+  - name: HK VMESS-18 | free-nodes - undefinedms
+    type: vmess
+    server: m.cnmjin.net
+    port: 16622
+    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
   - name: TG-@vvkj11 - undefinedms
     type: vmess
     server: 23.227.39.11
@@ -337,25 +403,43 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇹🇼_TW_中国台湾 - undefinedms
+  - name: 🇺🇸US_1|3.2MB/s - undefinedms
     type: vmess
-    server: 654168416355441.oylfmxz.cn
+    server: 172.245.106.236
+    port: 52080
+    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: 🇺🇸US_2|2.3MB/s - undefinedms
+    type: vmess
+    server: 107.172.18.132
+    port: 52080
+    uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: 🇭🇰HK_1|2.0MB/s - undefinedms
+    type: vmess
+    server: tobago-companion-toolbox-hansen.trycloudflare.com
     port: 443
-    uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
+    uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
     alterId: 0
     cipher: auto
     tls: true
     network: ws
     ws-opts:
-      path: /
+      path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
       headers:
-        Host: 654168416355441.oylfmxz.cn
-  - name: 🇨🇳_CN_中国 - undefinedms
+        Host: tobago-companion-toolbox-hansen.trycloudflare.com
+  - name: 🇺🇸US_3|4.2MB/s - undefinedms
     type: vmess
-    server: 112.132.215.108
-    port: 50002
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
+    server: 172.245.106.236
+    port: 23567
+    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+    alterId: 0
     cipher: auto
     tls: false
     network: tcp
@@ -502,6 +586,28 @@ proxies:
       path: /github.com/Alvin9999
       headers:
         Host: p132.613055.xyz
+  - name: 🇹🇼_TW_中国台湾 - undefinedms
+    type: vmess
+    server: 654168416355441.oylfmxz.cn
+    port: 443
+    uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 654168416355441.oylfmxz.cn
+  - name: 🇨🇳_CN_中国 - undefinedms
+    type: vmess
+    server: 112.132.215.108
+    port: 50002
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    tls: false
+    network: tcp
   - name: 🇺🇸_US_美国_1 - undefinedms
     type: vmess
     server: 104.18.114.188
@@ -831,6 +937,12 @@ proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
+      - US VMESS-08 | free-nodes - undefinedms
+      - US VMESS-09 | free-nodes - undefinedms
+      - 未知 VMESS-15 | free-nodes - undefinedms
+      - JP VMESS-16 | free-nodes - undefinedms
+      - US VMESS-17 | free-nodes - undefinedms
+      - HK VMESS-18 | free-nodes - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
       - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
@@ -859,8 +971,10 @@ proxy-groups:
       - 🇩🇪_德国 (67) - undefinedms
       - 🇮🇷_伊朗 - undefinedms
       - 🇮🇷_伊朗 (2) - undefinedms
-      - 🇹🇼_TW_中国台湾 - undefinedms
-      - 🇨🇳_CN_中国 - undefinedms
+      - 🇺🇸US_1|3.2MB/s - undefinedms
+      - 🇺🇸US_2|2.3MB/s - undefinedms
+      - 🇭🇰HK_1|2.0MB/s - undefinedms
+      - 🇺🇸US_3|4.2MB/s - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
@@ -872,6 +986,8 @@ proxy-groups:
       - 🇺🇸_US_美国_11 - undefinedms
       - 🇺🇸_US_美国_12 - undefinedms
       - 🇺🇸_US_美国_13 - undefinedms
+      - 🇹🇼_TW_中国台湾 - undefinedms
+      - 🇨🇳_CN_中国 - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_2 - undefinedms
       - 🇺🇸_US_美国_3 - undefinedms
@@ -903,6 +1019,12 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
+      - US VMESS-08 | free-nodes - undefinedms
+      - US VMESS-09 | free-nodes - undefinedms
+      - 未知 VMESS-15 | free-nodes - undefinedms
+      - JP VMESS-16 | free-nodes - undefinedms
+      - US VMESS-17 | free-nodes - undefinedms
+      - HK VMESS-18 | free-nodes - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
       - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
@@ -931,8 +1053,10 @@ proxy-groups:
       - 🇩🇪_德国 (67) - undefinedms
       - 🇮🇷_伊朗 - undefinedms
       - 🇮🇷_伊朗 (2) - undefinedms
-      - 🇹🇼_TW_中国台湾 - undefinedms
-      - 🇨🇳_CN_中国 - undefinedms
+      - 🇺🇸US_1|3.2MB/s - undefinedms
+      - 🇺🇸US_2|2.3MB/s - undefinedms
+      - 🇭🇰HK_1|2.0MB/s - undefinedms
+      - 🇺🇸US_3|4.2MB/s - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_4 - undefinedms
       - 🇬🇧_GB_英国 - undefinedms
@@ -944,6 +1068,8 @@ proxy-groups:
       - 🇺🇸_US_美国_11 - undefinedms
       - 🇺🇸_US_美国_12 - undefinedms
       - 🇺🇸_US_美国_13 - undefinedms
+      - 🇹🇼_TW_中国台湾 - undefinedms
+      - 🇨🇳_CN_中国 - undefinedms
       - 🇺🇸_US_美国_1 - undefinedms
       - 🇺🇸_US_美国_2 - undefinedms
       - 🇺🇸_US_美国_3 - undefinedms
