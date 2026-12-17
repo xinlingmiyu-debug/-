@@ -31,15 +31,41 @@ proxies:
       path: /HzuOihB6/
       headers:
         Host: 109.104.152.220
+  - name: 美国 Akamai科技公司CDN网络节点 - undefinedms
+    type: vmess
+    server: uk01a.anyco.vip
+    port: 443
+    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ccLS/fsldse_192.m3u8
+      headers:
+        Host: www.bing.com
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
-    server: 178.93.212.71
-    port: 1270
+    server: 178.93.212.150
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
-    network: tcp
+    network: raw
+  - name: 美国 Akamai科技公司CDN网络节点 - undefinedms
+    type: vmess
+    server: uk01a.anyco.vip
+    port: 443
+    uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: ws
+    ws-opts:
+      path: /ccLS/fsldse_192.m3u8
+      headers:
+        Host: www.bing.com
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
     server: 178.93.212.78
@@ -51,8 +77,8 @@ proxies:
     network: tcp
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
-    server: 178.93.212.132
-    port: 11371
+    server: 178.93.212.116
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -60,8 +86,8 @@ proxies:
     network: tcp
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
-    server: 178.93.212.150
-    port: 11371
+    server: 178.93.212.80
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -69,7 +95,7 @@ proxies:
     network: tcp
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
-    server: 178.93.212.123
+    server: 178.93.212.51
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -87,22 +113,13 @@ proxies:
     network: tcp
   - name: 乌克兰 V2CROSS.COM - undefinedms
     type: vmess
-    server: 178.93.212.114
+    server: 178.93.212.132
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 乌克兰 V2CROSS.COM - undefinedms
-    type: vmess
-    server: 178.93.212.161
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: raw
   - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
     type: vmess
     server: 45.80.111.9
@@ -642,8 +659,9 @@ proxy-groups:
     proxies:
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
+      - 美国 Akamai科技公司CDN网络节点 - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
+      - 美国 Akamai科技公司CDN网络节点 - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
@@ -699,8 +717,9 @@ proxy-groups:
       - Auto Select
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
+      - 美国 Akamai科技公司CDN网络节点 - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
-      - 乌克兰 V2CROSS.COM - undefinedms
+      - 美国 Akamai科技公司CDN网络节点 - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
       - 乌克兰 V2CROSS.COM - undefinedms
