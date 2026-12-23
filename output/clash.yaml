@@ -5,461 +5,7 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: DE VMESS-04 | free-nodes - 161ms
-    type: vmess
-    server: 82.153.62.189
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: TG-@vvkj11 - 7ms
-    type: vmess
-    server: 23.227.39.11
-    port: 8080
-    uuid: 969f1909-c0d3-4c30-813d-3aec5c838b7d
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /1IKYjV0r/
-      headers:
-        Host: dongtaiwang15.dtku47.xyz
-  - name: 🇺🇸 美国4|@ripaojiedian - 85ms
-    type: vmess
-    server: 176.116.35.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 美国4|@ripaojiedian - 84ms
-    type: vmess
-    server: 176.116.35.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇧🇪BE_1|2.5MB/s - 155ms
-    type: vmess
-    server: 188.191.111.58
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_1|1.8MB/s - 149ms
-    type: vmess
-    server: 151.242.31.179
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_2|3.5MB/s - 149ms
-    type: vmess
-    server: 64.204.147.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_3|2.5MB/s - 149ms
-    type: vmess
-    server: 151.242.31.53
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇮🇹IT_1|1.6MB/s - 169ms
-    type: vmess
-    server: 202.50.253.141
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_2|2.1MB/s - 22ms
-    type: vmess
-    server: 76.9.109.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_9|1.9MB/s - 149ms
-    type: vmess
-    server: 64.204.147.197
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_10|3.5MB/s - 148ms
-    type: vmess
-    server: 151.242.31.141
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_18|1.0MB/s - 148ms
-    type: vmess
-    server: 151.242.31.87
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_3|2.0MB/s - 22ms
-    type: vmess
-    server: 185.122.130.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_4|3.7MB/s - 49ms
-    type: vmess
-    server: 40.27.216.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪DE_13|2.4MB/s - 148ms
-    type: vmess
-    server: 64.204.147.249
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_6|1.2MB/s - 23ms
-    type: vmess
-    server: 185.122.130.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_7|3.3MB/s - 54ms
-    type: vmess
-    server: 173.232.182.114
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇮🇹IT_3|2.2MB/s - 176ms
-    type: vmess
-    server: 185.164.175.133
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_22|2.3MB/s - 30ms
-    type: vmess
-    server: 176.126.194.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇨🇦CA_1|1.1MB/s - 56ms
-    type: vmess
-    server: 178.93.212.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_26|2.4MB/s - 23ms
-    type: vmess
-    server: 185.122.130.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇨🇦 加拿大 | CAN 3 - 57ms
-    type: vmess
-    server: 178.93.212.206
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - 148ms
-    type: vmess
-    server: 64.204.147.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU 6 - 149ms
-    type: vmess
-    server: 151.242.31.143
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU 14 - 149ms
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU 15 - 149ms
-    type: vmess
-    server: 64.204.147.71
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇬🇧 英国 | GBR - 25ms
-    type: vmess
-    server: 185.122.130.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇬🇧 英国 | GBR 4 - 22ms
-    type: vmess
-    server: 185.122.130.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇮🇹 意大利 | ITA - 174ms
-    type: vmess
-    server: 185.164.175.114
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇲🇽 墨西哥 | MEX - 76ms
-    type: vmess
-    server: 151.242.20.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇲🇽 墨西哥 | MEX 2 - 74ms
-    type: vmess
-    server: 151.242.20.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇸🇪 瑞典 | SWE 2 - 172ms
-    type: vmess
-    server: 151.247.88.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸 美国 | USA 5 - 22ms
-    type: vmess
-    server: 76.9.109.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸 美国 | USA 6 - 22ms
-    type: vmess
-    server: 76.9.109.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸 美国 | USA 9 - 22ms
-    type: vmess
-    server: 76.9.109.80
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇨🇦 加拿大 | CAN #3 - 57ms'
-    type: vmess
-    server: 178.93.212.206
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇩🇪 德国 | DEU #1 - 148ms'
-    type: vmess
-    server: 64.204.147.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇩🇪 德国 | DEU #6 - 149ms'
-    type: vmess
-    server: 151.242.31.143
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇩🇪 德国 | DEU #14 - 149ms'
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇩🇪 德国 | DEU #15 - 149ms'
-    type: vmess
-    server: 64.204.147.71
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇬🇧 英国 | GBR #1 - 23ms'
-    type: vmess
-    server: 185.122.130.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇬🇧 英国 | GBR #4 - 22ms'
-    type: vmess
-    server: 185.122.130.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇮🇹 意大利 | ITA #1 - 176ms'
-    type: vmess
-    server: 185.164.175.114
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇲🇽 墨西哥 | MEX #1 - 73ms'
-    type: vmess
-    server: 151.242.20.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇲🇽 墨西哥 | MEX #2 - 76ms'
-    type: vmess
-    server: 151.242.20.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇸🇪 瑞典 | SWE #2 - 172ms'
-    type: vmess
-    server: 151.247.88.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇺🇸 美国 | USA #3 - 22ms'
-    type: vmess
-    server: 76.9.109.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇺🇸 美国 | USA #4 - 22ms'
-    type: vmess
-    server: 76.9.109.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: '🇺🇸 美国 | USA #6 - 22ms'
-    type: vmess
-    server: 76.9.109.80
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 6ms
+  - name: 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 4ms
     type: vmess
     server: 45.80.111.9
     port: 2082
@@ -472,25 +18,38 @@ proxies:
       path: /github.com/Alvin9999
       headers:
         Host: ip18.6929198.xyz
-  - name: DE - zhuhai.uk 02 - 159ms
+  - name: TG-@vvkj11 - 8ms
     type: vmess
-    server: 82.153.62.107
+    server: 23.227.39.11
+    port: 8080
+    uuid: 969f1909-c0d3-4c30-813d-3aec5c838b7d
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /1IKYjV0r/
+      headers:
+        Host: dongtaiwang15.dtku47.xyz
+  - name: 🇺🇸 美国4|@ripaojiedian - 47ms
+    type: vmess
+    server: 176.116.35.17
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: US - zhuhai.uk 11 - 21ms
+  - name: 美国4|@ripaojiedian - 46ms
     type: vmess
-    server: 76.9.109.42
-    port: 11371
+    server: 176.116.35.17
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇧🇪BE_1|2.5MB/s - 160ms
+  - name: 🇧🇪BE_1|2.5MB/s - 101ms
     type: vmess
     server: 188.191.111.58
     port: 1270
@@ -499,7 +58,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_1|1.8MB/s - 149ms
+  - name: 🇩🇪DE_1|1.8MB/s - 101ms
     type: vmess
     server: 151.242.31.179
     port: 1270
@@ -508,7 +67,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_2|3.5MB/s - 149ms
+  - name: 🇩🇪DE_2|3.5MB/s - 101ms
     type: vmess
     server: 64.204.147.15
     port: 11371
@@ -517,7 +76,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_3|2.5MB/s - 150ms
+  - name: 🇩🇪DE_3|2.5MB/s - 99ms
     type: vmess
     server: 151.242.31.53
     port: 1270
@@ -526,7 +85,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇮🇹IT_1|1.6MB/s - 169ms
+  - name: 🇮🇹IT_1|1.6MB/s - 113ms
     type: vmess
     server: 202.50.253.141
     port: 11371
@@ -535,7 +94,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_2|2.1MB/s - 22ms
+  - name: 🇺🇸US_2|2.1MB/s - 45ms
     type: vmess
     server: 76.9.109.8
     port: 1270
@@ -544,7 +103,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_9|1.9MB/s - 148ms
+  - name: 🇩🇪DE_9|1.9MB/s - 99ms
     type: vmess
     server: 64.204.147.197
     port: 1270
@@ -553,7 +112,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_10|3.5MB/s - 149ms
+  - name: 🇩🇪DE_10|3.5MB/s - 99ms
     type: vmess
     server: 151.242.31.141
     port: 11371
@@ -562,7 +121,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_11|1.1MB/s - 148ms
+  - name: 🇩🇪DE_18|1.0MB/s - 99ms
     type: vmess
     server: 151.242.31.87
     port: 11371
@@ -571,7 +130,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_3|2.0MB/s - 22ms
+  - name: 🇺🇸US_3|2.0MB/s - 63ms
     type: vmess
     server: 185.122.130.15
     port: 11371
@@ -580,7 +139,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_4|3.7MB/s - 50ms
+  - name: 🇺🇸US_4|3.7MB/s - 40ms
     type: vmess
     server: 40.27.216.35
     port: 1270
@@ -589,7 +148,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_13|2.4MB/s - 149ms
+  - name: 🇩🇪DE_13|2.4MB/s - 102ms
     type: vmess
     server: 64.204.147.249
     port: 11371
@@ -598,7 +157,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_6|1.2MB/s - 23ms
+  - name: 🇺🇸US_6|1.2MB/s - 59ms
     type: vmess
     server: 185.122.130.15
     port: 11371
@@ -607,7 +166,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_7|3.3MB/s - 54ms
+  - name: 🇺🇸US_7|3.3MB/s - 28ms
     type: vmess
     server: 173.232.182.114
     port: 11371
@@ -616,7 +175,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇮🇹IT_3|2.2MB/s - 174ms
+  - name: 🇮🇹IT_3|2.2MB/s - 115ms
     type: vmess
     server: 185.164.175.133
     port: 11371
@@ -625,16 +184,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪DE_18|1.0MB/s - 149ms
-    type: vmess
-    server: 151.242.31.87
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸US_22|2.3MB/s - 30ms
+  - name: 🇺🇸US_22|2.3MB/s - 62ms
     type: vmess
     server: 176.126.194.8
     port: 1270
@@ -643,7 +193,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇨🇦CA_1|1.1MB/s - 57ms
+  - name: 🇨🇦CA_1|1.1MB/s - 37ms
     type: vmess
     server: 178.93.212.8
     port: 1270
@@ -652,7 +202,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸US_26|2.4MB/s - 22ms
+  - name: 🇺🇸US_26|2.4MB/s - 60ms
     type: vmess
     server: 185.122.130.24
     port: 11371
@@ -661,43 +211,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇨🇦 加拿大 | CAN - 57ms
-    type: vmess
-    server: 178.93.212.206
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - 149ms
-    type: vmess
-    server: 64.204.147.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - 149ms
-    type: vmess
-    server: 151.242.31.143
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - 149ms
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - 149ms
+  - name: 🇩🇪 德国 | DEU 12 - 100ms
     type: vmess
     server: 64.204.147.71
     port: 1270
@@ -706,7 +220,16 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇬🇧 英国 | GBR - 24ms
+  - name: 🇬🇧 英国 | GBR - 63ms
+    type: vmess
+    server: 176.126.194.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇬🇧 英国 | GBR 2 - 69ms
     type: vmess
     server: 185.122.130.6
     port: 11371
@@ -715,16 +238,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇬🇧 英国 | GBR - 23ms
-    type: vmess
-    server: 185.122.130.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇮🇹 意大利 | ITA - 179ms
+  - name: 🇮🇹 意大利 | ITA 2 - 112ms
     type: vmess
     server: 185.164.175.114
     port: 11371
@@ -733,7 +247,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇲🇽 墨西哥 | MEX - 74ms
+  - name: 🇲🇽 墨西哥 | MEX 2 - 40ms
     type: vmess
     server: 151.242.20.8
     port: 1270
@@ -742,16 +256,16 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇲🇽 墨西哥 | MEX - 74ms
+  - name: 🇲🇽 墨西哥 | MEX 3 - 39ms
     type: vmess
-    server: 151.242.20.24
+    server: 151.242.20.33
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇸🇪 瑞典 | SWE - 175ms
+  - name: 🇸🇪 瑞典 | SWE 2 - 124ms
     type: vmess
     server: 151.247.88.15
     port: 11371
@@ -760,25 +274,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸 美国 | USA - 22ms
-    type: vmess
-    server: 76.9.109.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸 美国 | USA - 22ms
-    type: vmess
-    server: 76.9.109.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇺🇸 美国 | USA - 22ms
+  - name: 🇺🇸 美国 | USA - 46ms
     type: vmess
     server: 76.9.109.80
     port: 1270
@@ -787,7 +283,648 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇺🇸_US_美国_IPV4 (2) - 7ms
+  - name: 🇺🇸 美国 | USA 4 - 40ms
+    type: vmess
+    server: 40.27.216.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA 6 - 40ms
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA 7 - 44ms
+    type: vmess
+    server: 76.9.109.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA 9 - 39ms
+    type: vmess
+    server: 40.27.216.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA 11 - 15ms
+    type: vmess
+    server: 193.151.160.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA 12 - 46ms
+    type: vmess
+    server: 76.9.109.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇩🇪 德国 | DEU #9 - 100ms'
+    type: vmess
+    server: 64.204.147.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇬🇧 英国 | GBR #1 - 63ms'
+    type: vmess
+    server: 176.126.194.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇬🇧 英国 | GBR #2 - 59ms'
+    type: vmess
+    server: 185.122.130.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇮🇹 意大利 | ITA #2 - 113ms'
+    type: vmess
+    server: 185.164.175.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇲🇽 墨西哥 | MEX #2 - 45ms'
+    type: vmess
+    server: 151.242.20.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇲🇽 墨西哥 | MEX #3 - 42ms'
+    type: vmess
+    server: 151.242.20.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇸🇪 瑞典 | SWE #2 - 121ms'
+    type: vmess
+    server: 151.247.88.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #1 - 44ms'
+    type: vmess
+    server: 76.9.109.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #3 - 37ms'
+    type: vmess
+    server: 40.27.216.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #4 - 40ms'
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #5 - 45ms'
+    type: vmess
+    server: 76.9.109.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #6 - 38ms'
+    type: vmess
+    server: 40.27.216.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #7 - 15ms'
+    type: vmess
+    server: 193.151.160.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇺🇸 美国 | USA #8 - 46ms'
+    type: vmess
+    server: 76.9.109.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇲🇽MX_1|1.2MB/s - 41ms
+    type: vmess
+    server: 151.242.20.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪 德国 | DEU - 104ms
+    type: vmess
+    server: 151.242.31.105
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪 德国 | DEU - 103ms
+    type: vmess
+    server: 64.204.147.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇮🇹 意大利 | ITA - 114ms
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇨🇳_CN_中国 - 228ms
+    type: vmess
+    server: 112.132.215.108
+    port: 50002
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: 🇺🇸_US_美国_1 - 3ms
+    type: vmess
+    server: 104.26.0.206
+    port: 2086
+    uuid: bc65fac2-7dc7-426f-acdd-0779a5035bde
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: p1.613055.xyz
+  - name: 🇺🇸_US_美国_4 - 2ms
+    type: vmess
+    server: 104.26.0.15
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: m125.106778.xyz
+  - name: 🇺🇸_US_美国_7 - 3ms
+    type: vmess
+    server: 162.159.45.53
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: e104.808075.xyz
+  - name: 🇺🇸_US_美国_9 - 3ms
+    type: vmess
+    server: 104.26.0.100
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: m129.106778.xyz
+  - name: 🇺🇸_US_美国_10 - 3ms
+    type: vmess
+    server: 162.159.45.47
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: m129.106778.xyz
+  - name: 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 3ms
+    type: vmess
+    server: 104.18.114.56
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: m1.106778.xyz
+  - name: 🇺🇸_US_美国_11 - 3ms
+    type: vmess
+    server: 162.159.45.181
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: e104.808075.xyz
+  - name: 🇺🇸_US_美国_12 - 5ms
+    type: vmess
+    server: 162.159.45.77
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: m129.106778.xyz
+  - name: 🇺🇸_US_美国_13 - 5ms
+    type: vmess
+    server: 104.26.0.87
+    port: 2086
+    uuid: bc65fac2-7dc7-426f-acdd-0779a5035bde
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: p132.613055.xyz
+  - name: 🇺🇸_US_美国_1 - 3ms
+    type: vmess
+    server: 104.18.114.188
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_2 - 3ms
+    type: vmess
+    server: 104.18.114.33
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_3 - 3ms
+    type: vmess
+    server: 104.18.114.69
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 5ms
+    type: vmess
+    server: 194.36.55.4
+    port: 2082
+    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: ip18.6929198.xyz
+  - name: 🇺🇸_US_美国_4 - 3ms
+    type: vmess
+    server: 104.18.114.118
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_5 - 3ms
+    type: vmess
+    server: 162.159.45.165
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_6 - 3ms
+    type: vmess
+    server: 104.18.114.162
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_8 - 3ms
+    type: vmess
+    server: 104.26.0.87
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_9 - 2ms
+    type: vmess
+    server: 104.21.238.37
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_10 - 3ms
+    type: vmess
+    server: 104.26.0.239
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_11 - 3ms
+    type: vmess
+    server: 104.18.114.125
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_12 - 3ms
+    type: vmess
+    server: 104.21.238.148
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_13 - 3ms
+    type: vmess
+    server: 104.18.114.183
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 3ms
+    type: vmess
+    server: 190.93.244.1
+    port: 2082
+    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: ip18.6929198.xyz
+  - name: 🇺🇸_US_美国_14 - 3ms
+    type: vmess
+    server: 104.18.114.107
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_15 - 2ms
+    type: vmess
+    server: 104.26.0.183
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_16 - 3ms
+    type: vmess
+    server: 104.18.114.56
+    port: 8880
+    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: m1.106778.xyz
+  - name: 🇺🇸_US_美国_17 - 3ms
+    type: vmess
+    server: 104.26.0.71
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_18 - 3ms
+    type: vmess
+    server: 104.18.114.58
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_19 - 3ms
+    type: vmess
+    server: 104.18.114.122
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_20 - 3ms
+    type: vmess
+    server: 104.18.114.108
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_21 - 3ms
+    type: vmess
+    server: 104.21.238.182
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_22 - 3ms
+    type: vmess
+    server: 104.18.114.111
+    port: 2086
+    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: e5.808075.xyz
+  - name: 🇺🇸_US_美国_IPV4 (2) - 3ms
     type: vmess
     server: 172.66.0.1
     port: 443
@@ -826,306 +963,7 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: 🇺🇸_US_美国_1 - 6ms
-    type: vmess
-    server: 104.18.114.188
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_2 - 7ms
-    type: vmess
-    server: 104.18.114.33
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_3 - 6ms
-    type: vmess
-    server: 104.18.114.69
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 6ms
-    type: vmess
-    server: 194.36.55.4
-    port: 2082
-    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: ip18.6929198.xyz
-  - name: 🇺🇸_US_美国_4 - 7ms
-    type: vmess
-    server: 104.18.114.118
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_5 - 7ms
-    type: vmess
-    server: 162.159.45.165
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_6 - 7ms
-    type: vmess
-    server: 104.18.114.162
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_8 - 6ms
-    type: vmess
-    server: 104.26.0.87
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_9 - 7ms
-    type: vmess
-    server: 104.21.238.37
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_10 - 7ms
-    type: vmess
-    server: 104.26.0.239
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_11 - 6ms
-    type: vmess
-    server: 104.18.114.125
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_12 - 7ms
-    type: vmess
-    server: 104.21.238.148
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_13 - 6ms
-    type: vmess
-    server: 104.18.114.183
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 6ms
-    type: vmess
-    server: 190.93.244.1
-    port: 2082
-    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: ip18.6929198.xyz
-  - name: 🇺🇸_US_美国_14 - 6ms
-    type: vmess
-    server: 104.18.114.107
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_15 - 6ms
-    type: vmess
-    server: 104.26.0.183
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_16 - 6ms
-    type: vmess
-    server: 104.18.114.56
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: m1.106778.xyz
-  - name: 🇺🇸_US_美国_17 - 6ms
-    type: vmess
-    server: 104.26.0.71
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_18 - 6ms
-    type: vmess
-    server: 104.18.114.58
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_19 - 6ms
-    type: vmess
-    server: 104.18.114.122
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_20 - 6ms
-    type: vmess
-    server: 104.18.114.108
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_21 - 6ms
-    type: vmess
-    server: 104.21.238.182
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 🇺🇸_US_美国_22 - 7ms
-    type: vmess
-    server: 104.18.114.111
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: e5.808075.xyz
-  - name: 加拿大_安大略_01 - 57ms
+  - name: 加拿大_安大略_01 - 33ms
     type: vmess
     server: 178.93.212.231
     port: 11371
@@ -1134,7 +972,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 瑞典_StockholmCounty_01 - 171ms
+  - name: 瑞典_StockholmCounty_01 - 120ms
     type: vmess
     server: 151.247.88.8
     port: 1270
@@ -1143,389 +981,199 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇨🇳_CN_中国 - 204ms
-    type: vmess
-    server: 112.132.215.108
-    port: 50002
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    tls: false
-    network: tcp
-  - name: 🇺🇸_US_美国_1 - 7ms
-    type: vmess
-    server: 104.26.0.206
-    port: 2086
-    uuid: bc65fac2-7dc7-426f-acdd-0779a5035bde
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: p1.613055.xyz
-  - name: 🇺🇸_US_美国_4 - 6ms
-    type: vmess
-    server: 104.26.0.15
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: m125.106778.xyz
-  - name: 🇺🇸_US_美国_7 - 7ms
-    type: vmess
-    server: 162.159.45.53
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: e104.808075.xyz
-  - name: 🇺🇸_US_美国_9 - 7ms
-    type: vmess
-    server: 104.26.0.100
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: m129.106778.xyz
-  - name: 🇺🇸_US_美国_10 - 7ms
-    type: vmess
-    server: 162.159.45.47
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: m129.106778.xyz
-  - name: 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 6ms
-    type: vmess
-    server: 104.18.114.56
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: m1.106778.xyz
-  - name: 🇺🇸_US_美国_11 - 7ms
-    type: vmess
-    server: 162.159.45.181
-    port: 2086
-    uuid: 7d92ffc9-02e1-4087-8a46-cc4d76560917
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: e104.808075.xyz
-  - name: 🇺🇸_US_美国_12 - 7ms
-    type: vmess
-    server: 162.159.45.77
-    port: 8880
-    uuid: 90f8f4dc-8092-4355-9047-05f506f5e9ab
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: m129.106778.xyz
-  - name: 🇺🇸_US_美国_13 - 6ms
-    type: vmess
-    server: 104.26.0.87
-    port: 2086
-    uuid: bc65fac2-7dc7-426f-acdd-0779a5035bde
-    alterId: 0
-    cipher: auto
-    tls: false
-    network: ws
-    ws-opts:
-      path: /github.com/Alvin9999
-      headers:
-        Host: p132.613055.xyz
 proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
-      - DE VMESS-04 | free-nodes - 161ms
-      - TG-@vvkj11 - 7ms
-      - 🇺🇸 美国4|@ripaojiedian - 85ms
-      - 美国4|@ripaojiedian - 84ms
-      - 🇧🇪BE_1|2.5MB/s - 155ms
-      - 🇩🇪DE_1|1.8MB/s - 149ms
-      - 🇩🇪DE_2|3.5MB/s - 149ms
-      - 🇩🇪DE_3|2.5MB/s - 149ms
-      - 🇮🇹IT_1|1.6MB/s - 169ms
-      - 🇺🇸US_2|2.1MB/s - 22ms
-      - 🇩🇪DE_9|1.9MB/s - 149ms
-      - 🇩🇪DE_10|3.5MB/s - 148ms
-      - 🇩🇪DE_18|1.0MB/s - 148ms
-      - 🇺🇸US_3|2.0MB/s - 22ms
-      - 🇺🇸US_4|3.7MB/s - 49ms
-      - 🇩🇪DE_13|2.4MB/s - 148ms
-      - 🇺🇸US_6|1.2MB/s - 23ms
-      - 🇺🇸US_7|3.3MB/s - 54ms
-      - 🇮🇹IT_3|2.2MB/s - 176ms
-      - 🇺🇸US_22|2.3MB/s - 30ms
-      - 🇨🇦CA_1|1.1MB/s - 56ms
-      - 🇺🇸US_26|2.4MB/s - 23ms
-      - 🇨🇦 加拿大 | CAN 3 - 57ms
-      - 🇩🇪 德国 | DEU - 148ms
-      - 🇩🇪 德国 | DEU 6 - 149ms
-      - 🇩🇪 德国 | DEU 14 - 149ms
-      - 🇩🇪 德国 | DEU 15 - 149ms
-      - 🇬🇧 英国 | GBR - 25ms
-      - 🇬🇧 英国 | GBR 4 - 22ms
-      - 🇮🇹 意大利 | ITA - 174ms
-      - 🇲🇽 墨西哥 | MEX - 76ms
-      - 🇲🇽 墨西哥 | MEX 2 - 74ms
-      - 🇸🇪 瑞典 | SWE 2 - 172ms
-      - 🇺🇸 美国 | USA 5 - 22ms
-      - 🇺🇸 美国 | USA 6 - 22ms
-      - 🇺🇸 美国 | USA 9 - 22ms
-      - '🇨🇦 加拿大 | CAN #3 - 57ms'
-      - '🇩🇪 德国 | DEU #1 - 148ms'
-      - '🇩🇪 德国 | DEU #6 - 149ms'
-      - '🇩🇪 德国 | DEU #14 - 149ms'
-      - '🇩🇪 德国 | DEU #15 - 149ms'
-      - '🇬🇧 英国 | GBR #1 - 23ms'
-      - '🇬🇧 英国 | GBR #4 - 22ms'
-      - '🇮🇹 意大利 | ITA #1 - 176ms'
-      - '🇲🇽 墨西哥 | MEX #1 - 73ms'
-      - '🇲🇽 墨西哥 | MEX #2 - 76ms'
-      - '🇸🇪 瑞典 | SWE #2 - 172ms'
-      - '🇺🇸 美国 | USA #3 - 22ms'
-      - '🇺🇸 美国 | USA #4 - 22ms'
-      - '🇺🇸 美国 | USA #6 - 22ms'
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 6ms
-      - DE - zhuhai.uk 02 - 159ms
-      - US - zhuhai.uk 11 - 21ms
-      - 🇧🇪BE_1|2.5MB/s - 160ms
-      - 🇩🇪DE_1|1.8MB/s - 149ms
-      - 🇩🇪DE_2|3.5MB/s - 149ms
-      - 🇩🇪DE_3|2.5MB/s - 150ms
-      - 🇮🇹IT_1|1.6MB/s - 169ms
-      - 🇺🇸US_2|2.1MB/s - 22ms
-      - 🇩🇪DE_9|1.9MB/s - 148ms
-      - 🇩🇪DE_10|3.5MB/s - 149ms
-      - 🇩🇪DE_11|1.1MB/s - 148ms
-      - 🇺🇸US_3|2.0MB/s - 22ms
-      - 🇺🇸US_4|3.7MB/s - 50ms
-      - 🇩🇪DE_13|2.4MB/s - 149ms
-      - 🇺🇸US_6|1.2MB/s - 23ms
-      - 🇺🇸US_7|3.3MB/s - 54ms
-      - 🇮🇹IT_3|2.2MB/s - 174ms
-      - 🇩🇪DE_18|1.0MB/s - 149ms
-      - 🇺🇸US_22|2.3MB/s - 30ms
-      - 🇨🇦CA_1|1.1MB/s - 57ms
-      - 🇺🇸US_26|2.4MB/s - 22ms
-      - 🇨🇦 加拿大 | CAN - 57ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇬🇧 英国 | GBR - 24ms
-      - 🇬🇧 英国 | GBR - 23ms
-      - 🇮🇹 意大利 | ITA - 179ms
-      - 🇲🇽 墨西哥 | MEX - 74ms
-      - 🇲🇽 墨西哥 | MEX - 74ms
-      - 🇸🇪 瑞典 | SWE - 175ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸_US_美国_IPV4 (2) - 7ms
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 4ms
+      - TG-@vvkj11 - 8ms
+      - 🇺🇸 美国4|@ripaojiedian - 47ms
+      - 美国4|@ripaojiedian - 46ms
+      - 🇧🇪BE_1|2.5MB/s - 101ms
+      - 🇩🇪DE_1|1.8MB/s - 101ms
+      - 🇩🇪DE_2|3.5MB/s - 101ms
+      - 🇩🇪DE_3|2.5MB/s - 99ms
+      - 🇮🇹IT_1|1.6MB/s - 113ms
+      - 🇺🇸US_2|2.1MB/s - 45ms
+      - 🇩🇪DE_9|1.9MB/s - 99ms
+      - 🇩🇪DE_10|3.5MB/s - 99ms
+      - 🇩🇪DE_18|1.0MB/s - 99ms
+      - 🇺🇸US_3|2.0MB/s - 63ms
+      - 🇺🇸US_4|3.7MB/s - 40ms
+      - 🇩🇪DE_13|2.4MB/s - 102ms
+      - 🇺🇸US_6|1.2MB/s - 59ms
+      - 🇺🇸US_7|3.3MB/s - 28ms
+      - 🇮🇹IT_3|2.2MB/s - 115ms
+      - 🇺🇸US_22|2.3MB/s - 62ms
+      - 🇨🇦CA_1|1.1MB/s - 37ms
+      - 🇺🇸US_26|2.4MB/s - 60ms
+      - 🇩🇪 德国 | DEU 12 - 100ms
+      - 🇬🇧 英国 | GBR - 63ms
+      - 🇬🇧 英国 | GBR 2 - 69ms
+      - 🇮🇹 意大利 | ITA 2 - 112ms
+      - 🇲🇽 墨西哥 | MEX 2 - 40ms
+      - 🇲🇽 墨西哥 | MEX 3 - 39ms
+      - 🇸🇪 瑞典 | SWE 2 - 124ms
+      - 🇺🇸 美国 | USA - 46ms
+      - 🇺🇸 美国 | USA 4 - 40ms
+      - 🇺🇸 美国 | USA 6 - 40ms
+      - 🇺🇸 美国 | USA 7 - 44ms
+      - 🇺🇸 美国 | USA 9 - 39ms
+      - 🇺🇸 美国 | USA 11 - 15ms
+      - 🇺🇸 美国 | USA 12 - 46ms
+      - '🇩🇪 德国 | DEU #9 - 100ms'
+      - '🇬🇧 英国 | GBR #1 - 63ms'
+      - '🇬🇧 英国 | GBR #2 - 59ms'
+      - '🇮🇹 意大利 | ITA #2 - 113ms'
+      - '🇲🇽 墨西哥 | MEX #2 - 45ms'
+      - '🇲🇽 墨西哥 | MEX #3 - 42ms'
+      - '🇸🇪 瑞典 | SWE #2 - 121ms'
+      - '🇺🇸 美国 | USA #1 - 44ms'
+      - '🇺🇸 美国 | USA #3 - 37ms'
+      - '🇺🇸 美国 | USA #4 - 40ms'
+      - '🇺🇸 美国 | USA #5 - 45ms'
+      - '🇺🇸 美国 | USA #6 - 38ms'
+      - '🇺🇸 美国 | USA #7 - 15ms'
+      - '🇺🇸 美国 | USA #8 - 46ms'
+      - 🇲🇽MX_1|1.2MB/s - 41ms
+      - 🇩🇪 德国 | DEU - 104ms
+      - 🇩🇪 德国 | DEU - 103ms
+      - 🇮🇹 意大利 | ITA - 114ms
+      - 🇨🇳_CN_中国 - 228ms
+      - 🇺🇸_US_美国_1 - 3ms
+      - 🇺🇸_US_美国_4 - 2ms
+      - 🇺🇸_US_美国_7 - 3ms
+      - 🇺🇸_US_美国_9 - 3ms
+      - 🇺🇸_US_美国_10 - 3ms
+      - 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 3ms
+      - 🇺🇸_US_美国_11 - 3ms
+      - 🇺🇸_US_美国_12 - 5ms
+      - 🇺🇸_US_美国_13 - 5ms
+      - 🇺🇸_US_美国_1 - 3ms
+      - 🇺🇸_US_美国_2 - 3ms
+      - 🇺🇸_US_美国_3 - 3ms
+      - 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 5ms
+      - 🇺🇸_US_美国_4 - 3ms
+      - 🇺🇸_US_美国_5 - 3ms
+      - 🇺🇸_US_美国_6 - 3ms
+      - 🇺🇸_US_美国_8 - 3ms
+      - 🇺🇸_US_美国_9 - 2ms
+      - 🇺🇸_US_美国_10 - 3ms
+      - 🇺🇸_US_美国_11 - 3ms
+      - 🇺🇸_US_美国_12 - 3ms
+      - 🇺🇸_US_美国_13 - 3ms
+      - 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 3ms
+      - 🇺🇸_US_美国_14 - 3ms
+      - 🇺🇸_US_美国_15 - 2ms
+      - 🇺🇸_US_美国_16 - 3ms
+      - 🇺🇸_US_美国_17 - 3ms
+      - 🇺🇸_US_美国_18 - 3ms
+      - 🇺🇸_US_美国_19 - 3ms
+      - 🇺🇸_US_美国_20 - 3ms
+      - 🇺🇸_US_美国_21 - 3ms
+      - 🇺🇸_US_美国_22 - 3ms
+      - 🇺🇸_US_美国_IPV4 (2) - 3ms
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - 6ms
       - '@DeltaKroneckerGithub_3021_IPV4 - 6ms'
-      - 🇺🇸_US_美国_1 - 6ms
-      - 🇺🇸_US_美国_2 - 7ms
-      - 🇺🇸_US_美国_3 - 6ms
-      - 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 6ms
-      - 🇺🇸_US_美国_4 - 7ms
-      - 🇺🇸_US_美国_5 - 7ms
-      - 🇺🇸_US_美国_6 - 7ms
-      - 🇺🇸_US_美国_8 - 6ms
-      - 🇺🇸_US_美国_9 - 7ms
-      - 🇺🇸_US_美国_10 - 7ms
-      - 🇺🇸_US_美国_11 - 6ms
-      - 🇺🇸_US_美国_12 - 7ms
-      - 🇺🇸_US_美国_13 - 6ms
-      - 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 6ms
-      - 🇺🇸_US_美国_14 - 6ms
-      - 🇺🇸_US_美国_15 - 6ms
-      - 🇺🇸_US_美国_16 - 6ms
-      - 🇺🇸_US_美国_17 - 6ms
-      - 🇺🇸_US_美国_18 - 6ms
-      - 🇺🇸_US_美国_19 - 6ms
-      - 🇺🇸_US_美国_20 - 6ms
-      - 🇺🇸_US_美国_21 - 6ms
-      - 🇺🇸_US_美国_22 - 7ms
-      - 加拿大_安大略_01 - 57ms
-      - 瑞典_StockholmCounty_01 - 171ms
-      - 🇨🇳_CN_中国 - 204ms
-      - 🇺🇸_US_美国_1 - 7ms
-      - 🇺🇸_US_美国_4 - 6ms
-      - 🇺🇸_US_美国_7 - 7ms
-      - 🇺🇸_US_美国_9 - 7ms
-      - 🇺🇸_US_美国_10 - 7ms
-      - 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 6ms
-      - 🇺🇸_US_美国_11 - 7ms
-      - 🇺🇸_US_美国_12 - 7ms
-      - 🇺🇸_US_美国_13 - 6ms
+      - 加拿大_安大略_01 - 33ms
+      - 瑞典_StockholmCounty_01 - 120ms
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: Proxy
     type: select
     proxies:
       - Auto Select
-      - DE VMESS-04 | free-nodes - 161ms
-      - TG-@vvkj11 - 7ms
-      - 🇺🇸 美国4|@ripaojiedian - 85ms
-      - 美国4|@ripaojiedian - 84ms
-      - 🇧🇪BE_1|2.5MB/s - 155ms
-      - 🇩🇪DE_1|1.8MB/s - 149ms
-      - 🇩🇪DE_2|3.5MB/s - 149ms
-      - 🇩🇪DE_3|2.5MB/s - 149ms
-      - 🇮🇹IT_1|1.6MB/s - 169ms
-      - 🇺🇸US_2|2.1MB/s - 22ms
-      - 🇩🇪DE_9|1.9MB/s - 149ms
-      - 🇩🇪DE_10|3.5MB/s - 148ms
-      - 🇩🇪DE_18|1.0MB/s - 148ms
-      - 🇺🇸US_3|2.0MB/s - 22ms
-      - 🇺🇸US_4|3.7MB/s - 49ms
-      - 🇩🇪DE_13|2.4MB/s - 148ms
-      - 🇺🇸US_6|1.2MB/s - 23ms
-      - 🇺🇸US_7|3.3MB/s - 54ms
-      - 🇮🇹IT_3|2.2MB/s - 176ms
-      - 🇺🇸US_22|2.3MB/s - 30ms
-      - 🇨🇦CA_1|1.1MB/s - 56ms
-      - 🇺🇸US_26|2.4MB/s - 23ms
-      - 🇨🇦 加拿大 | CAN 3 - 57ms
-      - 🇩🇪 德国 | DEU - 148ms
-      - 🇩🇪 德国 | DEU 6 - 149ms
-      - 🇩🇪 德国 | DEU 14 - 149ms
-      - 🇩🇪 德国 | DEU 15 - 149ms
-      - 🇬🇧 英国 | GBR - 25ms
-      - 🇬🇧 英国 | GBR 4 - 22ms
-      - 🇮🇹 意大利 | ITA - 174ms
-      - 🇲🇽 墨西哥 | MEX - 76ms
-      - 🇲🇽 墨西哥 | MEX 2 - 74ms
-      - 🇸🇪 瑞典 | SWE 2 - 172ms
-      - 🇺🇸 美国 | USA 5 - 22ms
-      - 🇺🇸 美国 | USA 6 - 22ms
-      - 🇺🇸 美国 | USA 9 - 22ms
-      - '🇨🇦 加拿大 | CAN #3 - 57ms'
-      - '🇩🇪 德国 | DEU #1 - 148ms'
-      - '🇩🇪 德国 | DEU #6 - 149ms'
-      - '🇩🇪 德国 | DEU #14 - 149ms'
-      - '🇩🇪 德国 | DEU #15 - 149ms'
-      - '🇬🇧 英国 | GBR #1 - 23ms'
-      - '🇬🇧 英国 | GBR #4 - 22ms'
-      - '🇮🇹 意大利 | ITA #1 - 176ms'
-      - '🇲🇽 墨西哥 | MEX #1 - 73ms'
-      - '🇲🇽 墨西哥 | MEX #2 - 76ms'
-      - '🇸🇪 瑞典 | SWE #2 - 172ms'
-      - '🇺🇸 美国 | USA #3 - 22ms'
-      - '🇺🇸 美国 | USA #4 - 22ms'
-      - '🇺🇸 美国 | USA #6 - 22ms'
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 6ms
-      - DE - zhuhai.uk 02 - 159ms
-      - US - zhuhai.uk 11 - 21ms
-      - 🇧🇪BE_1|2.5MB/s - 160ms
-      - 🇩🇪DE_1|1.8MB/s - 149ms
-      - 🇩🇪DE_2|3.5MB/s - 149ms
-      - 🇩🇪DE_3|2.5MB/s - 150ms
-      - 🇮🇹IT_1|1.6MB/s - 169ms
-      - 🇺🇸US_2|2.1MB/s - 22ms
-      - 🇩🇪DE_9|1.9MB/s - 148ms
-      - 🇩🇪DE_10|3.5MB/s - 149ms
-      - 🇩🇪DE_11|1.1MB/s - 148ms
-      - 🇺🇸US_3|2.0MB/s - 22ms
-      - 🇺🇸US_4|3.7MB/s - 50ms
-      - 🇩🇪DE_13|2.4MB/s - 149ms
-      - 🇺🇸US_6|1.2MB/s - 23ms
-      - 🇺🇸US_7|3.3MB/s - 54ms
-      - 🇮🇹IT_3|2.2MB/s - 174ms
-      - 🇩🇪DE_18|1.0MB/s - 149ms
-      - 🇺🇸US_22|2.3MB/s - 30ms
-      - 🇨🇦CA_1|1.1MB/s - 57ms
-      - 🇺🇸US_26|2.4MB/s - 22ms
-      - 🇨🇦 加拿大 | CAN - 57ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇩🇪 德国 | DEU - 149ms
-      - 🇬🇧 英国 | GBR - 24ms
-      - 🇬🇧 英国 | GBR - 23ms
-      - 🇮🇹 意大利 | ITA - 179ms
-      - 🇲🇽 墨西哥 | MEX - 74ms
-      - 🇲🇽 墨西哥 | MEX - 74ms
-      - 🇸🇪 瑞典 | SWE - 175ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸 美国 | USA - 22ms
-      - 🇺🇸_US_美国_IPV4 (2) - 7ms
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - 4ms
+      - TG-@vvkj11 - 8ms
+      - 🇺🇸 美国4|@ripaojiedian - 47ms
+      - 美国4|@ripaojiedian - 46ms
+      - 🇧🇪BE_1|2.5MB/s - 101ms
+      - 🇩🇪DE_1|1.8MB/s - 101ms
+      - 🇩🇪DE_2|3.5MB/s - 101ms
+      - 🇩🇪DE_3|2.5MB/s - 99ms
+      - 🇮🇹IT_1|1.6MB/s - 113ms
+      - 🇺🇸US_2|2.1MB/s - 45ms
+      - 🇩🇪DE_9|1.9MB/s - 99ms
+      - 🇩🇪DE_10|3.5MB/s - 99ms
+      - 🇩🇪DE_18|1.0MB/s - 99ms
+      - 🇺🇸US_3|2.0MB/s - 63ms
+      - 🇺🇸US_4|3.7MB/s - 40ms
+      - 🇩🇪DE_13|2.4MB/s - 102ms
+      - 🇺🇸US_6|1.2MB/s - 59ms
+      - 🇺🇸US_7|3.3MB/s - 28ms
+      - 🇮🇹IT_3|2.2MB/s - 115ms
+      - 🇺🇸US_22|2.3MB/s - 62ms
+      - 🇨🇦CA_1|1.1MB/s - 37ms
+      - 🇺🇸US_26|2.4MB/s - 60ms
+      - 🇩🇪 德国 | DEU 12 - 100ms
+      - 🇬🇧 英国 | GBR - 63ms
+      - 🇬🇧 英国 | GBR 2 - 69ms
+      - 🇮🇹 意大利 | ITA 2 - 112ms
+      - 🇲🇽 墨西哥 | MEX 2 - 40ms
+      - 🇲🇽 墨西哥 | MEX 3 - 39ms
+      - 🇸🇪 瑞典 | SWE 2 - 124ms
+      - 🇺🇸 美国 | USA - 46ms
+      - 🇺🇸 美国 | USA 4 - 40ms
+      - 🇺🇸 美国 | USA 6 - 40ms
+      - 🇺🇸 美国 | USA 7 - 44ms
+      - 🇺🇸 美国 | USA 9 - 39ms
+      - 🇺🇸 美国 | USA 11 - 15ms
+      - 🇺🇸 美国 | USA 12 - 46ms
+      - '🇩🇪 德国 | DEU #9 - 100ms'
+      - '🇬🇧 英国 | GBR #1 - 63ms'
+      - '🇬🇧 英国 | GBR #2 - 59ms'
+      - '🇮🇹 意大利 | ITA #2 - 113ms'
+      - '🇲🇽 墨西哥 | MEX #2 - 45ms'
+      - '🇲🇽 墨西哥 | MEX #3 - 42ms'
+      - '🇸🇪 瑞典 | SWE #2 - 121ms'
+      - '🇺🇸 美国 | USA #1 - 44ms'
+      - '🇺🇸 美国 | USA #3 - 37ms'
+      - '🇺🇸 美国 | USA #4 - 40ms'
+      - '🇺🇸 美国 | USA #5 - 45ms'
+      - '🇺🇸 美国 | USA #6 - 38ms'
+      - '🇺🇸 美国 | USA #7 - 15ms'
+      - '🇺🇸 美国 | USA #8 - 46ms'
+      - 🇲🇽MX_1|1.2MB/s - 41ms
+      - 🇩🇪 德国 | DEU - 104ms
+      - 🇩🇪 德国 | DEU - 103ms
+      - 🇮🇹 意大利 | ITA - 114ms
+      - 🇨🇳_CN_中国 - 228ms
+      - 🇺🇸_US_美国_1 - 3ms
+      - 🇺🇸_US_美国_4 - 2ms
+      - 🇺🇸_US_美国_7 - 3ms
+      - 🇺🇸_US_美国_9 - 3ms
+      - 🇺🇸_US_美国_10 - 3ms
+      - 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 3ms
+      - 🇺🇸_US_美国_11 - 3ms
+      - 🇺🇸_US_美国_12 - 5ms
+      - 🇺🇸_US_美国_13 - 5ms
+      - 🇺🇸_US_美国_1 - 3ms
+      - 🇺🇸_US_美国_2 - 3ms
+      - 🇺🇸_US_美国_3 - 3ms
+      - 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 5ms
+      - 🇺🇸_US_美国_4 - 3ms
+      - 🇺🇸_US_美国_5 - 3ms
+      - 🇺🇸_US_美国_6 - 3ms
+      - 🇺🇸_US_美国_8 - 3ms
+      - 🇺🇸_US_美国_9 - 2ms
+      - 🇺🇸_US_美国_10 - 3ms
+      - 🇺🇸_US_美国_11 - 3ms
+      - 🇺🇸_US_美国_12 - 3ms
+      - 🇺🇸_US_美国_13 - 3ms
+      - 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 3ms
+      - 🇺🇸_US_美国_14 - 3ms
+      - 🇺🇸_US_美国_15 - 2ms
+      - 🇺🇸_US_美国_16 - 3ms
+      - 🇺🇸_US_美国_17 - 3ms
+      - 🇺🇸_US_美国_18 - 3ms
+      - 🇺🇸_US_美国_19 - 3ms
+      - 🇺🇸_US_美国_20 - 3ms
+      - 🇺🇸_US_美国_21 - 3ms
+      - 🇺🇸_US_美国_22 - 3ms
+      - 🇺🇸_US_美国_IPV4 (2) - 3ms
       - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4 - 6ms
       - '@DeltaKroneckerGithub_3021_IPV4 - 6ms'
-      - 🇺🇸_US_美国_1 - 6ms
-      - 🇺🇸_US_美国_2 - 7ms
-      - 🇺🇸_US_美国_3 - 6ms
-      - 🇬🇧_GB_英国->🇨🇦_CA_加拿大 - 6ms
-      - 🇺🇸_US_美国_4 - 7ms
-      - 🇺🇸_US_美国_5 - 7ms
-      - 🇺🇸_US_美国_6 - 7ms
-      - 🇺🇸_US_美国_8 - 6ms
-      - 🇺🇸_US_美国_9 - 7ms
-      - 🇺🇸_US_美国_10 - 7ms
-      - 🇺🇸_US_美国_11 - 6ms
-      - 🇺🇸_US_美国_12 - 7ms
-      - 🇺🇸_US_美国_13 - 6ms
-      - 🇺🇸_US_美国->🇨🇦_CA_加拿大 - 6ms
-      - 🇺🇸_US_美国_14 - 6ms
-      - 🇺🇸_US_美国_15 - 6ms
-      - 🇺🇸_US_美国_16 - 6ms
-      - 🇺🇸_US_美国_17 - 6ms
-      - 🇺🇸_US_美国_18 - 6ms
-      - 🇺🇸_US_美国_19 - 6ms
-      - 🇺🇸_US_美国_20 - 6ms
-      - 🇺🇸_US_美国_21 - 6ms
-      - 🇺🇸_US_美国_22 - 7ms
-      - 加拿大_安大略_01 - 57ms
-      - 瑞典_StockholmCounty_01 - 171ms
-      - 🇨🇳_CN_中国 - 204ms
-      - 🇺🇸_US_美国_1 - 7ms
-      - 🇺🇸_US_美国_4 - 6ms
-      - 🇺🇸_US_美国_7 - 7ms
-      - 🇺🇸_US_美国_9 - 7ms
-      - 🇺🇸_US_美国_10 - 7ms
-      - 🇺🇸_US_美国->🇷🇺_RU_俄罗斯 - 6ms
-      - 🇺🇸_US_美国_11 - 7ms
-      - 🇺🇸_US_美国_12 - 7ms
-      - 🇺🇸_US_美国_13 - 6ms
+      - 加拿大_安大略_01 - 33ms
+      - 瑞典_StockholmCounty_01 - 120ms
 rules:
   - MATCH,Proxy
